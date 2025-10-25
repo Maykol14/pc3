@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Emote Exclusivo",
+    "image": "imagenes/es01.png",
+    "description": "Emote Fantasma Real: gesto legendario con estilo único.",
+    "year": "Ppular",
+    "genre": "Emote",
+    "rating": 7.0,
+    "duration": "124 min",
+    "director": "Colin Trevorrow",
+    "cast": ["Chris Pratt", "Bryce Dallas Howard", "Vincent D'Onofrio"],
+    "synopsis": "Veintidós años después de los acontecimientos de Jurassic Park, Isla Nublar ahora cuenta con un parque temático de dinosaurios completamente funcional, Jurassic World, como se concibió originalmente por John Hammond. Después de 10 años de operación y declive de visitantes, el parque crea un nuevo dinosaur híbrido para despertar el interés del público, pero esto sale terriblemente mal."
+  },
+  {
+    "id": 2,
+    "title": "Pass Royale",
+    "image": "imagenes/es02.png",
+    "description": "Pass Royale: ofrece recompensas exclusivas, oro y cofres premium.",
+    "year": "Popular",
+    "genre": "Pase de batalla",
+    "rating": 8.1,
+    "duration": "98 min",
+    "director": "Dean DeBlois, Chris Sanders",
+    "cast": ["Jay Baruchel", "Gerard Butler", "Craig Ferguson"],
+    "synopsis": "Hiccup es un adolescente vikingo que no encaja exactamente en la tradición ancestral de su tribu como cazador de dragones. Su mundo se trastorna cuando encuentra a Toothless, un dragón que lo desafía a él y a su tribu a ver el mundo desde un punto de vista totalmente diferente."
+  },
+  {
+    "id": 3,
+    "title": "Evolucion del Fantasma Real",
+    "image": "imagenes/es03.png",
+    "description": "Fantasma Real: carta legendaria rápida e invisible que ataca con gran daño en área.",
+    "year": "Popular",
+    "genre": "Evolucion",
+    "rating": 8.1,
+    "duration": "127 min",
+    "director": "Steven Spielberg",
+    "cast": ["Sam Neill", "Laura Dern", "Jeff Goldblum"],
+    "synopsis": "Un multimillonario excéntrico y un grupo de científicos genéticos han creado un parque temático de dinosaurios clonados. Antes de abrir la atracción al público, invitan a un equipo para que haga una inspección y se asegure de que el parque es seguro. Sin embargo, el parque resulta ser cualquier cosa menos seguro cuando los dinosaurios se liberan."
+  },
+  {
+    "id": 4,
+    "title": "Evolucion del Ejercito de Esqueletos",
+    "image": "imagenes/04.png",
+    "description": "Evolución de Ejército de Esqueletos: mejora su fuerza y velocidad en batalla.s",
+    "year": "Popular",
+    "genre": "Evolucion",
+    "rating": 7.7,
+    "duration": "100 min",
+    "director": "Tatsuya Nagamine",
+    "cast": ["Masako Nozawa", "Ryo Horikawa", "Toshio Furukawa"],
+    "synopsis": "La Tierra está en paz después del Torneo de Poder. Goku, sabiendo que existen individuos aún más fuertes en otros universos, pasa todos los días entrenando para alcanzar un nivel aún mayor. Entonces, un día aparece ante Goku y Vegeta un Saiyajin llamado Broly, a quien nunca habían visto antes."
+  }
+]

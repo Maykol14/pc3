@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Royal Api</title>
+    <script
+      src="https://unpkg.com/react@18/umd/react.development.js"
+      crossorigin
+    ></script>
+    <script
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+      crossorigin
+    ></script>
+    <script src="https://unpkg.com/babel-standalone@6.26.0/babel.min.js"></script>
+  </head>
+
+  <body class="flex flex-col min-h-screen">
+    <!-- Contenido principal -->
+    <div id="header"></div>
+    <div id="moviesgrid" class="flex-1"></div>
+    <div class="contenedor"></div>
+    <footer class="bg-black text-white py-20 text-center">
+      <div class="max-w-5xl mx-auto">
+        <img
+          src="imagenes/logo.jpg"
+          alt="RoyaleAPI"
+          class="w-24 mx-auto mb-3"
+        />
+        <p class="text-sm">
+          RoyaleAPI<br />
+          La Molina, Lima<br />
+          Perú
+        </p>
+        <p class="mt-2 text-xs text-gray-400">
+          Fan Content Policy | Privacy Policy | Terms of Service
+        </p>
+      </div>
+    </footer>
+
+    <script type="text/babel" src="js/app.js"></script>
+    <script type="text/babel" src="js/estandartes.js"></script>
+  </body>
+</html>
